@@ -1,0 +1,186 @@
+/* home page css*/
+
+@font-face {
+    font-family: 'CornerCafe';
+    src: url("../fonts/CornerCafe.ttf") format('truetype'),
+        url('../fonts/CornerCafe.otf') format('opentype');
+}
+
+.logo-txt{
+    font-family: "CornerCafe", "Copperplate", "Papyrus", "fantasy" !important;
+    font-weight: normal;
+    font-style: normal;
+}
+
+#name{
+  color: #D8A81F !important;
+}
+
+.custom-btn {
+	color: #ffffff !important;
+	background-color: #39598e !important;
+	border-color: #39598e;
+}
+.hero {
+    position: relative;
+    height: 100vh; 
+    background: url('../images/cafe.jpg') no-repeat center center/cover;
+  }
+  
+  /* add overlay for readability*/
+  .hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5); 
+  }
+  .bg-section {
+    position: relative;
+    height: 100vh;
+    background: url('../images/wall-min.jpg') no-repeat center center/cover;
+  }
+
+  .hero-content{
+    padding: 70px 0;
+    padding-top: 15%;
+    text-align: center;
+  }
+
+  /* all files css*/
+  .footer{
+    background-color: #B12E13 !important;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  
+
+  li {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+html, body {
+  height: 100%; /* Ensure html and body take full height */
+  margin: 0; /* Remove default margins */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url("../images/wall-min.jpg")
+}
+
+
+main {
+  flex-grow: 1; /* Allows the main content to expand and push the footer down */
+  align-items: center;    
+  justify-content: center; 
+}
+
+
+/*Criteria css*/
+#me{
+  display: inline;
+  height: 100%;
+  width: 100%;
+}
+
+.img-crop {
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 100%;
+}
+#intro-txt{
+  font-size: larger;
+  background-color: rgba(0,0,0,0.5);
+
+}
+#criteria{
+  color: #B12E13;
+  position: relative;
+  font-size: 140px;
+  left: 100px;
+  bottom: 800px;
+}
+
+#criteria-list{
+  position: relative;
+  bottom: 650px;
+  font-size: 50px
+}
+
+.criteria-row{
+  align-items: center;
+}
+
+.criteria-col{
+  justify-content: center;
+}
+.criteria-bg{
+  display: flex;
+  align-items: center; /* Centers vertically */
+  justify-content: center; /* Centers horizontally (optional) */
+  background-image: url("../images/wall-min.jpg");
+  height: 100vh;
+  flex-grow: 1;
+  margin-top: auto;
+}
+
+#criteria-title{
+  color: #ffffff;
+  font-size: 100px;
+ 
+}
+
+
+
+
+
+/*Map css*/
+.map-bg {
+  background-image: url("../images/wall-min.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh; 
+}
+#map { 
+  height: 300px; 
+  width: 100%; 
+  min-height: 100vh;
+  max-width: 500px;
+  border-radius: 8px;
+
+}
+
+.map-col{
+  align-items: center; /* Centers vertically */
+  justify-content: center; /* Centers horizontally (optional) */
+}
+.container {
+  display: grid;
+}
+
+#rating-card{
+  /* background: radial-gradient(circle at 0% 0%, #E26464 25%, #C4DCD1 26%, #C4DCD1 40%);
+   background-repeat: repeat-x;
+   margin-right: 25px;*/
+  
+   width: 70%; 
+   margin: 20px 0;
+   border-radius: 8px;
+   max-width: 500px;
+
+ }
+
+
+ @media (min-width: 768px) {
+  #map {
+    height: 50vh; /* taller map for tablets+ */
+  }
+}
